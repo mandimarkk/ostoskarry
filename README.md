@@ -1,6 +1,6 @@
 # Ostoskärrydatalle käyttöä -projekti (KAMK 2025)
 
-Tässä viiden hengen ryhmäprojektissa jalostettiin ostoskärryjen sijaintisensorien tuottamaa dataa kauppiaalle hyödylliseen muotoon ja rakennettiin Docker-kontteihin automatisoitu ETL-prosessi sekä Streamlit Dashboard, jolla datan visualisointeja pystyi tarkastelemaan.
+Tässä viiden hengen ryhmäprojektissa jalostettiin Pythonia käyttäen ostoskärryjen sijaintisensorien tuottamaa dataa kauppiaalle hyödylliseen muotoon ja rakennettiin Docker-kontteihin automatisoitu ETL-prosessi, Postgres-tietokanta sekä Streamlit Dashboard, jolla datan visualisointeja pystyi tarkastelemaan.
 
 V. 2026 tämän repositorion sisältämä projekti ei ole tällaisenaan suoritettavissa, koska käytetty Postgres-versio on vanhentunut eikä alkuperäistä dataa ole saatavilla.
 
