@@ -1,0 +1,16 @@
+# streamlit/requirements.txt (Suositeltu sisältö)
+
+streamlit==1.44.1
+pandas==2.2.3
+plotly==6.0.1
+SQLAlchemy==2.0.40
+Pillow==11.2.1
+numpy==2.2.4
+pytz==2025.2
+psycopg2-binary==2.9.10
+matplotlib==3.8.4
+scipy==1.13.0
+geopandas==0.14.3
+shapely==2.0.4
+seaborn==0.13.2
+scikit-learn==1.4.2

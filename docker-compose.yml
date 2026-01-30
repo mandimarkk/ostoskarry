@@ -1,0 +1,76 @@
+services:
+  db:
+    container_name: postgres-db
+    image: postgres
+    ports:
+      - 5432:5432
+    environment:
+      - POSTGRES_USER=myuser
+      - POSTGRES_PASSWORD=mypassword
+      - POSTGRES_DB=mydatabase
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    networks:
+      - iiwari-network
+    healthcheck: 
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5   
+      
+  toolset:
+    image: ubuntu:24.04
+    container_name: project-tools
+    volumes:
+      - ./src:/tools
+    networks:
+      - iiwari-network
+    command: sleep infinity
+
+  etl:
+    build: ./etl
+    depends_on:
+      db: 
+        condition: service_healthy
+    environment:
+      - DB_HOST=db
+      - DB_PORT=5432
+      - DB_NAME=mydatabase
+      - DB_USER=myuser
+      - DB_PASSWORD=mypassword
+    volumes:
+      - ./data:/app/data
+      - ./processed_data:/app/processed_data
+    networks:
+      - iiwari-network
+
+  streamlit:
+    build:
+      context: ./streamlit
+    container_name: streamlit 
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./streamlit:/app
+      - ./codes:/app/codes
+      - ./photos:/app/photos
+    command: streamlit run dashboard.py --server.port=8501 --server.address=0.0.0.0
+    environment:
+      - DB_HOST=db
+      - DB_PORT=5432
+      - DB_NAME=mydatabase
+      - DB_USER=myuser
+      - DB_PASSWORD=mypassword
+      - IS_DOCKER=true
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - iiwari-network
+
+networks:
+  iiwari-network:
+    driver: bridge
+
+volumes:
+  postgres-data:

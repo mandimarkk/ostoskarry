@@ -1,0 +1,143 @@
+site_name: "Scrumbags: Projekti 1"
+
+nav:
+  - "Alku": "index.md"
+  - "Projektiryhmä": "ryhma.md"
+  - "Demotallenteet": "demot.md"
+  - "Yksilötason arviointi": "yksilon_arviointi.md"
+  - "Ryhmätason arviointi": "ryhman_arviointi.md"
+  - "Väliraportti": "valiraportti.md"
+  - "Loppuraportti": "loppuraportti.md"
+  - "Projektisuunnitelmaluonnos 22.3": "wiki/Projektisuunnitelmaluonnos-22.3..md"
+  - "Toimintatavat, tehtävänjako ja sprinttisuunnitelma": "wiki/Toimintatavat-tehtävänjako-ja-sprinttisuunnitelma.md"
+  - "Koodit": 
+      - "Streamlit Dashboard": "koodit/streamlit_dashboard.md"
+      - "ETL-prosessi": "koodit/etl.md"
+      - "Tietokantayhteys moduuli": "koodit/dbmoduuli.md"
+      - "Analyysifunktiot": "koodit/analyysifunktiot.md"
+  - "Scrum-muistiot":
+      - "Sprint 1":
+          - "Sprint Planning 23.3": "wiki/SPRINT 1/SPRINT-1-Sprint-Planning-23.3..md"
+          - "Daily Scrum 24.3": "wiki/SPRINT 1/SPRINT-1-Daily-Scrum-24.3..md"
+          - "Daily Scrum 25.3": "wiki/SPRINT 1/SPRINT-1-Daily-Scrum-25.3..md"
+          - "Daily Scrum 26.3": "wiki/SPRINT 1/SPRINT-1-Daily-Scrum-26.3..md"
+          - "Daily Scrum 27.3": "wiki/SPRINT 1/SPRINT-1-Daily-scrum-27.3..md"
+          - "Daily Scrum 28.3": "wiki/SPRINT 1/SPRINT-1-Daily-scrum-28.3.md"
+          - "Demo 30.3": "wiki/SPRINT 1/SPRINT-1-Demo-30.3..md"
+          - "Retrospektiivi 30.3": "wiki/SPRINT 1/SPRINT-1-Retrospektiivi-30.03..md"
+      - "Sprint 2":
+          - "Daily Scrum 1.4": "wiki/SPRINT 2/SPRINT-2-Daily-Scrum-1.4..md"
+          - "Daily Scrum 2.4": "wiki/SPRINT 2/SPRINT-2-Daily-Scrum-2.4..md"
+          - "Daily Scrum 3.4": "wiki/SPRINT 2/SPRINT-2-Daily-Scrum-3.4..md"
+          - "Daily Scrum 4.4": "wiki/SPRINT 2/SPRINT-2-Daily-Scrum-4.4..md"
+          - "Daily Scrum 31.3": "wiki/SPRINT 2/SPRINT-2-Daily-Scrum-31.3..md"
+          - "Retrospektiivi 6.4": "wiki/SPRINT 2/SPRINT-2-retrospektiivi-6.4..md"
+          - "Sprint Planning 30.03": "wiki/SPRINT 2/SPRINT-2-Sprint-Planning-30.03..md"
+      - "Sprint 3":
+          - "Daily Scrum 7.4": "wiki/SPRINT 3/Sprint-3-Daily-Scrum-7.4..md"
+          - "Daily Scrum 8.4": "wiki/SPRINT 3/Sprint-3-Daily-Scrum-8.4..md"
+          - "Daily Scrum 9.4": "wiki/SPRINT 3/Sprint-3-Daily-Scrum-9.4..md"
+          - "Daily Scrum 10.4": "wiki/SPRINT 3/Sprint-3-Daily-Scrum-10.4..md"
+          - "Daily Scrum 11.4": "wiki/SPRINT 3/Sprint-3-Daily-Scrum-11.4..md"
+          - "Daily Scrum 14.4": "wiki/SPRINT 3/SPRINT-3-Daily-Scrum-14.4..md"
+          - "Palaveri 13.4": "wiki/SPRINT 3/SPRINT-3-kehittäjien-palaveri-13.4..md"
+          - "Palaveri 14.4": "wiki/SPRINT 3/SPRINT-3-palaveri-14.4.-välidemoon-valmistautuminen-ja-projektin-yleinen-tilanne.md"
+          - "Retrospektiivi 15.4": "wiki/SPRINT 3/Sprint-3-Retrospektiivi-15.4..md"
+          - "Sprinttisuunnittelu 6.4.2025": "wiki/SPRINT 3/SPRINT-3-Sprinttisuunnitelu-6.4.2025.md"
+      - "Sprint 4":
+          - "Daily Scrum 16.4": "wiki/SPRINT 4/SPRINT-4-Daily-Scrum-16.4..md"
+          - "Daily Scrum 17.4": "wiki/SPRINT 4/SPRINT-4-Daily-Scrum-17.4..md"
+          - "Demo": "wiki/SPRINT 4/SPRINT-4-Demo.md"
+          - "Retrospektiivi 21.4": "wiki/SPRINT 4/Sprint-4-Retrospektiivi-21.4..md"
+          - "Sprinttisuunnittelu 15.4": "wiki/SPRINT 4/SPRINT-4-Sprinttisuunnittelu-15.4..md"
+      - "Sprint 5":
+          - "Sprint Planning 21.4.2025": "wiki/SPRINT 5/SPRINT-5-Sprint-Planning-21.4.2025.md"
+          - "Daily Scrum 22.4": "wiki/SPRINT 5/SPRINT-5-Daily-Scrum-22.4..md"
+          - "Daily Scrum 23.4": "wiki/SPRINT 5/SPRINT-5-Daily-Scrum-23.4..md"
+          - "Daily Scrum 24.4": "wiki/SPRINT 5/SPRINT-5-Daily-Scrum-24.4..md"
+          - "Daily Scrum 25.4": "wiki/SPRINT 5/SPRINT-5-Daily-Scrum-25.4..md"
+          - "Retrospektiivi 27.4": "wiki/SPRINT 5/SPRINT-5-RETROSPEKTIIVI-27.4..md"
+          - "Demo": "wiki/SPRINT 5/SPRINT-5-demo.md"
+      - "Sprint 6": 
+          - "Sprint Planning 27.4.": "wiki/SPRINT 6/SPRINT-6-Sprint-Planning-27.4..md"
+          - "Daily Scrum 28.4.": "wiki/SPRINT 6/SPRINT-6-Daily-scrum-28.4..md"
+          - "Daily Scrum 29.4.": wiki\SPRINT 6\SPRINT-6-Daily-scrum-29.4..md
+          - "Daily Scrum 30.4.": wiki\SPRINT 6\SPRINT-6-Daily-scrum-30.4..md
+          - "Daily Scrum 2.5.": wiki\SPRINT 6\SPRINT-6-Daily-scrum-02.05.-.md
+          - "Retrospektiivi 4.5.": wiki\SPRINT 6\SPRINT-6-Retrospektiivi-4.5..md
+      - "Sprint 7": 
+          - "Sprint Planning 4.5.": wiki\SPRINT 7\SPRINT-7-Sprint-planning-4.5..md
+          - "Daily Scrum 5.5.": wiki\SPRINT 7\SPRINT-7-Daily-scrum-5.5..md
+          - "Daily Scrum 6.5.": wiki\SPRINT 7\SPRINT-7-Daily-Scrum-6.5.-ETÄNÄ.md
+          - "Daily Scrum 7.5.": wiki\SPRINT 7\SPRINT-7-Daily-Scrum-7.5.-ETÄNÄ.md
+          - "Daily Scrum 8.5.": wiki\SPRINT 7\SPRINT-7-Daily-Scrum-8.5.-ETÄNÄ.md
+          - "Daily Scrum 9.5.": wiki\SPRINT 7\SPRINT-7-Daily-Scrum-9.5..md
+          - "Loppuraportin suunnittelupalaveri 9.5.": wiki\SPRINT 7\SPRINT-7-Loppuraportin-suunnittelupalaveri-9.5..md
+          - "Demo 10.5.": wiki\SPRINT 7\SPRINT-7-Demo.md
+          - "Retrospektiivi 10.5.": wiki\SPRINT 7\SPRINT-7-Retrospektiivi-10.5..md    
+      - "Sprint 8": 
+          - "Sprint Planning 10.5.": wiki\SPRINT 8\SPRINT-8-Sprinttisuunnittelu-10.5.2025.md
+          - "Daily Scrum 12.5.": wiki\SPRINT 8\SPRINT-8-Daily-Scrum-12.5..md
+          - "Daily Scrum 13.5.": wiki\SPRINT 8\SPRINT-8-Daily-Scrum-13.5..md
+          - "Daily Scrum 14.5.": wiki\SPRINT 8\SPRINT-8-Daily-Scrum-14.5..md
+          - "Daily Scrum 15.5.": wiki\SPRINT 8\SPRINT-8-Daily-Scrum-15.5..md
+          - "Daily Scrum 16.5.": wiki\SPRINT 8\SPRINT-8-Daily-Scrum-16.5..md
+          - "Retrospektiivi 18.5.": wiki\SPRINT 8\SPRINT-8-retrospektiivi.md
+          
+theme:
+  name: material
+  language: fi
+  features:
+#    - navigation.tabs
+    - content.code.copy
+    - content.code.annotate
+  palette:
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Vaihda vaaleaan tilaan
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Vaihda tummaan tilaan
+  navigation_depth: 4
+  collapse_navigation: True
+  sticky_navigation: True
+  titles_only: False
+  highlightjs: True
+  hljs_languages:
+    - yaml
+    - rust
+
+markdown_extensions:
+  - admonition              # Admonitions
+  - pymdownx.details        # Admonitions
+  - pymdownx.superfences    # Admonitions
+  - smarty
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+
+  - def_list                  # Todo-listojen raksitteluun
+  - pymdownx.tasklist:        # Todo-listojen raksitteluun
+      custom_checkbox: true   # Todo-listojen raksitteluun
+
+extra_css:
+  - css/custom.css
+
+plugins:
+  - search
+  - include-markdown 
+  - mkdocstrings:
+      handlers:
+        python:
+          paths:
+            - .
+          options:
+            show_root_heading: false
+            show_source: true
+            selection:
+              members: all

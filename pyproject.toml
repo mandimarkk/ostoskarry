@@ -1,0 +1,28 @@
+[project]
+name = "projekti-1-scrumbags"
+version = "0.1.0"
+description = "Utilizing shopping cart location data"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.2.1",
+    "mkdocs>=1.6.1",
+    "mkdocs-material>=9.6.8",
+    "mkdocstrings[python]>=0.29.0",
+    "mkdocs-include-markdown-plugin>=0.9.0",
+    "pandas>=2.2.3",
+    "streamlit>=1.43.2",
+    "psycopg2-binary>=2.9.10",
+    "psycopg2==2.9.10",
+    "sqlalchemy>=2.0.39",
+    "matplotlib>=3.10.1",
+    "shapely>=2.1.0",
+    "pyyaml>=6.0.2",
+    "geopandas>=1.0.1",
+    "plotly>=6.0.1",
+    "seaborn>=0.13.2",
+    "pytest>=8.3.5",
+    "scipy>=1.15.3",
+]
+
+[tool.uv]
